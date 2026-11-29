@@ -27,16 +27,13 @@ const en = {
 	"guide.2":
 		"Knowledge Base keeps texts on infrastructure and software engineering in English and Vietnamese. Read it, search it or ask AI.",
 	"guide.3":
-		"Web Nhanh turns a template into your website, live at yourname.hoandat.io.vn in minutes.",
-	"guide.4":
 		"Here is the key. One sign-in opens every app, including the ones still being built.",
 	"route.label": "Route",
 	"route.0": "Launch",
 	"route.1": "Chat",
 	"route.2": "Knowledge Base",
-	"route.3": "Web Nhanh",
-	"route.4": "The key",
-	"route.5": "More apps",
+	"route.3": "The key",
+	"route.4": "More apps",
 
 	"hero.title": "One account. A universe of apps.",
 	"hero.apps.label": "Apps to start with",
@@ -54,9 +51,6 @@ const en = {
 	"kb.title": "Everything worth knowing, in English and Vietnamese.",
 	"kb.body":
 		"It covers infrastructure and software engineering, laid out as one universe you can read, search and ask AI.",
-	"webnhanh.title": "A website from a template, live in minutes.",
-	"webnhanh.body":
-		"Pick a template (shop, wedding invitation, café menu, profile, Tết greeting), edit the text and photos on your phone and publish it at yourname.hoandat.io.vn. Visitors' orders and replies land in the app. You can also deploy from a public git link or a zip.",
 
 	"key.title": "One key opens every door.",
 	"key.body":
@@ -93,8 +87,6 @@ const en = {
 	"group.fun.intro": "Just for fun.",
 	"group.learn.title": "Learning",
 	"group.learn.intro": "Look things up in seconds.",
-	"group.app.webnhanh":
-		"A website from a template, published at its own address.",
 	"group.app.chat": "Fast messaging with searchable history and bots.",
 	"group.app.tieude": "An AI bot that does small writing jobs for free.",
 	"group.app.scribe":
@@ -152,16 +144,13 @@ const vi: Record<StringKey, string> = {
 	"guide.2":
 		"Knowledge Base giữ kiến thức song ngữ Anh – Việt về hạ tầng và kỹ thuật phần mềm. Đọc, tìm hay hỏi AI đều được.",
 	"guide.3":
-		"Web Nhanh biến mẫu có sẵn thành website của bạn, lên mạng ở tên-bạn.hoandat.io.vn sau vài phút.",
-	"guide.4":
 		"Đây là chìa khoá. Đăng nhập một lần là mở được mọi app, kể cả app đang xây.",
 	"route.label": "Lộ trình",
 	"route.0": "Khởi hành",
 	"route.1": "Chat",
 	"route.2": "Knowledge Base",
-	"route.3": "Web Nhanh",
-	"route.4": "Chìa khoá",
-	"route.5": "Thêm app",
+	"route.3": "Chìa khoá",
+	"route.4": "Thêm app",
 
 	"hero.title": "Một tài khoản. Cả vũ trụ app.",
 	"hero.apps.label": "Các app để bắt đầu",
@@ -179,9 +168,6 @@ const vi: Record<StringKey, string> = {
 	"kb.title": "Kho tri thức song ngữ Anh – Việt.",
 	"kb.body":
 		"Hạ tầng và kỹ thuật phần mềm, xếp thành một vũ trụ để bạn đọc, tìm và hỏi AI.",
-	"webnhanh.title": "Website từ mẫu có sẵn, lên mạng sau vài phút.",
-	"webnhanh.body":
-		"Chọn mẫu (bán hàng, thiệp cưới, thực đơn quán, hồ sơ cá nhân, thiệp Tết), sửa chữ và ảnh ngay trên điện thoại rồi đăng ở tên-bạn.hoandat.io.vn. Đơn hàng và lời nhắn của khách về thẳng app. Bạn cũng có thể gắn link git công khai hoặc tải file zip lên là có website.",
 
 	"key.title": "Một chìa khoá mở mọi cửa.",
 	"key.body":
@@ -218,8 +204,6 @@ const vi: Record<StringKey, string> = {
 	"group.fun.intro": "Chơi cho vui, xem cho đã.",
 	"group.learn.title": "Học tập",
 	"group.learn.intro": "Tra cứu là có.",
-	"group.app.webnhanh":
-		"Làm website từ mẫu có sẵn và đăng ngay ở địa chỉ riêng.",
 	"group.app.chat": "Nhắn tin nhanh, tìm lại lịch sử tin nhắn và dùng bot.",
 	"group.app.tieude": "Bot AI làm giúp miễn phí các việc viết nhỏ.",
 	"group.app.scribe":
@@ -275,16 +259,13 @@ const zhCN: Record<StringKey, string> = {
 	"guide.1": "第一站：Chat。每条消息都能再搜到，机器人的也一样。",
 	"guide.2":
 		"Knowledge Base 收录英语和越南语的基础设施与软件工程文章。可以阅读、搜索，也可以问 AI。",
-	"guide.3":
-		"Web Nhanh 把模板变成你的网站，几分钟就能在 yourname.hoandat.io.vn 上线。",
-	"guide.4": "这就是钥匙。登录一次就能打开所有应用，包括还在开发中的。",
+	"guide.3": "这就是钥匙。登录一次就能打开所有应用，包括还在开发中的。",
 	"route.label": "航线",
 	"route.0": "出发",
 	"route.1": "Chat",
 	"route.2": "Knowledge Base",
-	"route.3": "Web Nhanh",
-	"route.4": "钥匙",
-	"route.5": "更多应用",
+	"route.3": "钥匙",
+	"route.4": "更多应用",
 
 	"hero.title": "一个账号，一整个应用宇宙。",
 	"hero.apps.label": "从这些应用开始",
@@ -301,9 +282,6 @@ const zhCN: Record<StringKey, string> = {
 	"kb.title": "值得了解的知识，英语和越南语双语。",
 	"kb.body":
 		"涵盖基础设施和软件工程，排成一个宇宙，你可以阅读、搜索，也可以问 AI。",
-	"webnhanh.title": "用模板做网站，几分钟上线。",
-	"webnhanh.body":
-		"选一个模板（网店、婚礼请柬、咖啡馆菜单、个人简介、春节贺卡），在手机上修改文字和照片，然后发布到 yourname.hoandat.io.vn。访客的订单和留言直接进入应用。你也可以通过公开的 git 链接或 zip 文件部署。",
 
 	"key.title": "一把钥匙，打开每一扇门。",
 	"key.body":
@@ -337,7 +315,6 @@ const zhCN: Record<StringKey, string> = {
 	"group.fun.intro": "纯粹图个开心。",
 	"group.learn.title": "学习",
 	"group.learn.intro": "几秒就能查到。",
-	"group.app.webnhanh": "用模板做网站，发布在专属地址。",
 	"group.app.chat": "快速聊天，历史消息可搜索，还有机器人。",
 	"group.app.tieude": "免费帮你完成小型写作任务的 AI 机器人。",
 	"group.app.scribe": "录音并转成可搜索、可编辑的文字稿。",

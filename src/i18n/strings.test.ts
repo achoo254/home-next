@@ -63,7 +63,7 @@ describe("page structure", () => {
 		const apps = [...hero.matchAll(/class="hero-app" href="([^"]+)"/g)].map(
 			(match) => new URL((match[1] ?? "").replaceAll("&amp;", "&")).host,
 		);
-		expect(apps).toEqual(["tuvi.hoandat.com", "webnhanh.hoandat.com"]);
+		expect(apps).toEqual(["tuvi.hoandat.com"]);
 		expect(hero).toMatch(
 			/href="https:\/\/auth\.hoandat\.com\/account\?signup=1" data-i18n="hero\.cta\.signup"/,
 		);
@@ -88,7 +88,6 @@ describe("apps by kind", () => {
 
 	it("lists every app under Tools, Entertainment or Learning", () => {
 		expect(hostsOf("tools")).toEqual([
-			"webnhanh.hoandat.com",
 			"chat.hoandat.com",
 			"tieude.hoandat.com",
 			"scribe.hoandat.com",

@@ -36,7 +36,7 @@ import { createWarpStars } from "./warp-stars";
 
 export interface FlightSceneOptions {
 	readonly canvas: HTMLCanvasElement;
-	/** Sections whose centres mark stages 0..6, in page order. */
+	/** Sections whose centres mark stages 0..LAST_STAGE, in page order. */
 	readonly stageSections: readonly HTMLElement[];
 	readonly reducedMotion: boolean;
 	/** Called with false when the WebGL context is lost, true when drawn again. */

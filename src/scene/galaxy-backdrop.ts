@@ -3,7 +3,7 @@
  * (`public/sky-<set>-<stage>-<width>.webp`), cross-faded as the ship flies from
  * stop to stop. Each panorama is framed a little larger than the screen and
  * slides past while the ship travels, so leaving a chapter feels like flying
- * on. A light colour grade from the stage's mood ties the six skies to the
+ * on. A light colour grade from the stage's mood ties the five skies to the
  * page. It is drawn into a render target once per frame and used as the
  * scene background, so the glass tiles (whose refraction pass also draws the
  * background) still refract it. Behind the copy it calms down to keep text
@@ -40,7 +40,7 @@ const LARGE_SKY_QUERY = "(min-width: 1000px), (min-resolution: 2dppx)";
  * renamed to match, and the stand-in in main.css), never new bytes under
  * an old name.
  */
-const SKY_SET = "glossy2";
+const SKY_SET = "glossy3";
 
 /** The panorama for one stage, sized for this screen. */
 function skyImageUrl(stage: number, large: boolean): string {
@@ -106,7 +106,7 @@ const fragmentShader = /* glsl */ `
 		vec3 b = mix(uDeep, sampleSky(uSkyB, uPanB), uReadyB);
 		vec3 sky = mix(a, b, uMix);
 
-		// A light grade towards the stage's mood, so six different photos
+		// A light grade towards the stage's mood, so five different photos
 		// still read as one journey.
 		float lum = dot(sky, vec3(0.2126, 0.7152, 0.0722));
 		vec3 tint = normalised(mix(uMid, uGlow, smoothstep(0.02, 0.35, lum)));
