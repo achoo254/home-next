@@ -8,7 +8,7 @@ Home (`home-next`): trang landing tĩnh của `hoandat.com` (Vite + TypeScript, 
 
 ## Deploy prod
 
-Không có môi trường dev hay staging: xong việc, push hết lên `main`, kiểm `ci`, rồi `bash ../tools/deploy-prod.sh home-next` (script của workspace `hoandat-app`). Không cần hỏi trước. Vẫn hỏi trước khi sửa bí mật hay chạy script setup. Chuẩn chung: `../docs/deploy-standard.md`; chi tiết riêng ở mục Deploy của `README.md`.
+Không có môi trường dev hay staging: xong việc, push hết lên `main`, kiểm `ci` bằng `bash ../tools/ci-status.sh`, rồi `bash ../tools/deploy-prod.sh home-next` (script của workspace `hoandat-app`). Không cần hỏi trước. Vẫn hỏi trước khi sửa bí mật hay chạy script setup. Chuẩn chung: `../docs/deploy-standard.md`; chi tiết riêng ở mục Deploy của `README.md`.
 
 ## Repo công khai
 
