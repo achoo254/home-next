@@ -1,7 +1,7 @@
 /**
  * The route of the ship: a smooth curve through five stops, one per stage
  * of the page (0 launch, 1 Chat, 2 Knowledge Base, 3 the key, 4 the
- * workshop). The scroll stage maps straight onto the curve, so stage 3 is
+ * apps by kind). The scroll stage maps straight onto the curve, so stage 3 is
  * exactly the key's stop.
  */
 import { CatmullRomCurve3, Vector3 } from "three";

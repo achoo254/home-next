@@ -63,7 +63,7 @@ describe("page structure", () => {
 		const apps = [...hero.matchAll(/class="hero-app" href="([^"]+)"/g)].map(
 			(match) => new URL((match[1] ?? "").replaceAll("&amp;", "&")).host,
 		);
-		expect(apps).toEqual(["tuvi.hoandat.com"]);
+		expect(apps).toEqual(["kb.hoandat.com", "chat.hoandat.com"]);
 		expect(hero).toMatch(
 			/href="https:\/\/auth\.hoandat\.com\/account\?signup=1" data-i18n="hero\.cta\.signup"/,
 		);
@@ -73,7 +73,7 @@ describe("page structure", () => {
 describe("apps by kind", () => {
 	const section = html.slice(
 		html.indexOf('<section id="groups"'),
-		html.indexOf('<section class="made"'),
+		html.indexOf('<section id="workshop"'),
 	);
 	const hostsIn = (part: string): string[] =>
 		[...part.matchAll(/href="(https:\/\/[^"]+)"/g)].map(
@@ -102,10 +102,27 @@ describe("apps by kind", () => {
 		expect(hostsOf("learn")).toEqual(["kb.hoandat.com"]);
 	});
 
-	it("keeps the section out of the app stops and the route", () => {
+	it("shows entertainment after the other kinds, and the workshop after them all", () => {
+		const at = (marker: string) => html.indexOf(marker);
+		for (const [tools, learn, fun] of [
+			['id="group-tools"', 'id="group-learn"', 'id="group-fun"'],
+			['id="footer-tools"', 'id="footer-learn"', 'id="footer-fun"'],
+		] as const) {
+			expect(at(tools)).toBeLessThan(at(learn));
+			expect(at(learn)).toBeLessThan(at(fun));
+		}
+		expect(at('<section id="groups"')).toBeLessThan(
+			at('<section id="workshop"'),
+		);
+	});
+
+	it("is the last stop, so the guide leaves before it, with no app stop of its own", () => {
 		const route = html.slice(html.indexOf('<nav class="route"'));
 		expect(route).not.toMatch(/Scribe|Localman|Tunelo/);
-		expect(section).not.toContain("data-stage=");
+		expect(section.match(/data-stage="/g)).toHaveLength(1);
+		expect(html.lastIndexOf("data-stage=")).toBe(
+			html.indexOf('data-stage="groups"'),
+		);
 	});
 
 	it("names the three kinds for each language", () => {

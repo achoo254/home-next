@@ -23,7 +23,7 @@ export interface SkyMood {
 	readonly accent: number;
 }
 
-/** One mood per stage: hero, Chat, Knowledge Base, account, workshop. */
+/** One mood per stage: hero, Chat, Knowledge Base, account, apps by kind. */
 export const SKY_MOODS: readonly SkyMood[] = [
 	{ deep: 0x07051a, mid: 0x1d1550, glow: 0x6e56cf, accent: 0xe796f3 },
 	{ deep: 0x060619, mid: 0x1a1b5c, glow: 0x5b6cff, accent: 0x8874d8 },

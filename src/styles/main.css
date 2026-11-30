@@ -751,7 +751,7 @@ main,
 
 /* ---------- Apps by kind ---------- */
 
-/* Three columns after the main apps: Tools, Entertainment, Learning. One line
+/* Three columns after the main apps: Tools, Learning, Entertainment. One line
    per app, no art, so the list stays a quick index rather than another stop. */
 .groups {
 	padding-block: var(--space-9);
