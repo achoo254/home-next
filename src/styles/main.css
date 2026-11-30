@@ -583,6 +583,8 @@ main,
 	display: flex;
 	align-items: center;
 	min-height: var(--target);
+	/* Titles wrap on a phone: keeps two links apart. */
+	padding-block: var(--space-2);
 	font-size: var(--step--1);
 }
 
