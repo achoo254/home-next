@@ -62,7 +62,7 @@ export function applyLocale(root: Document, locale: Locale): void {
 		if (isStringKey(key)) element.textContent = strings[key];
 	}
 
-	for (const attribute of ["aria-label", "alt", "content"] as const) {
+	for (const attribute of ["aria-label", "alt", "content", "href"] as const) {
 		const dataName = `data-i18n-${attribute}`;
 		for (const element of root.querySelectorAll(`[${dataName}]`)) {
 			const key = element.getAttribute(dataName) ?? "";

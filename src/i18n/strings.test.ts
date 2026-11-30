@@ -70,6 +70,24 @@ describe("page structure", () => {
 	});
 });
 
+describe("texts of Knowledge Base", () => {
+	it("links three texts in the page's language, as the HTML ships them in English", () => {
+		const keys = [...html.matchAll(/data-i18n-href="([^"]+)"/g)].map(
+			(match) => match[1] ?? "",
+		);
+		expect(keys).toHaveLength(3);
+		for (const key of keys) {
+			if (!isStringKey(key)) throw new Error(key);
+			for (const locale of LOCALES)
+				expect(STRINGS[locale][key]).toMatch(
+					/^https:\/\/kb\.hoandat\.com\/d\/[0-9a-f-]{36}$/,
+				);
+			expect(html).toContain(`href="${STRINGS.en[key]}"`);
+			expect(STRINGS.vi[key]).not.toBe(STRINGS.en[key]);
+		}
+	});
+});
+
 describe("apps by kind", () => {
 	const section = html.slice(
 		html.indexOf('<section id="groups"'),

@@ -48,6 +48,15 @@ const en = {
 	"chat.title": "Messages you can find again.",
 	"chat.body":
 		"Fast messaging with searchable history and bots, built for the web first.",
+	"kb.read.ssh": "SSH keys instead of passwords on Ubuntu 24.04",
+	"kb.read.ssh.url":
+		"https://kb.hoandat.com/d/a8bf024c-06ed-422f-a792-1bd57eb46ae8",
+	"kb.read.compose": "Running a multi-service app with Docker Compose",
+	"kb.read.compose.url":
+		"https://kb.hoandat.com/d/a5f88d06-5b86-4d7b-8f08-211d82ce3634",
+	"kb.read.dns": "DNS on Ubuntu: how your machine looks up domain names",
+	"kb.read.dns.url":
+		"https://kb.hoandat.com/d/6b35faed-7fa3-4ae0-a748-e57895fec0cc",
 	"kb.title": "Everything worth knowing, in English and Vietnamese.",
 	"kb.body":
 		"It covers infrastructure and software engineering, laid out as one universe you can read, search and ask AI.",
@@ -165,6 +174,15 @@ const vi: Record<StringKey, string> = {
 	"chat.title": "Tin nhắn tìm lại được.",
 	"chat.body":
 		"Nhắn tin nhanh, tìm lại lịch sử tin nhắn và dùng bot, làm cho web trước tiên.",
+	"kb.read.ssh": "Khoá SSH thay mật khẩu trên Ubuntu 24.04",
+	"kb.read.ssh.url":
+		"https://kb.hoandat.com/d/33c6d8db-d54c-4c3a-8564-cafb4be273d6",
+	"kb.read.compose": "Chạy ứng dụng nhiều dịch vụ bằng Docker Compose",
+	"kb.read.compose.url":
+		"https://kb.hoandat.com/d/c7d3c643-b5ac-4c48-86b1-75bec87dfb30",
+	"kb.read.dns": "DNS trên Ubuntu: máy bạn tra tên miền thế nào",
+	"kb.read.dns.url":
+		"https://kb.hoandat.com/d/98e55f1d-23ce-49d7-97f6-6cfae88e4dca",
 	"kb.title": "Kho tri thức song ngữ Anh – Việt.",
 	"kb.body":
 		"Hạ tầng và kỹ thuật phần mềm, xếp thành một vũ trụ để bạn đọc, tìm và hỏi AI.",
@@ -279,6 +297,15 @@ const zhCN: Record<StringKey, string> = {
 
 	"chat.title": "找得回来的消息。",
 	"chat.body": "快速聊天，历史消息可搜索，还有机器人，为网页优先打造。",
+	"kb.read.ssh": "在 Ubuntu 24.04 上用 SSH 密钥代替密码",
+	"kb.read.ssh.url":
+		"https://kb.hoandat.com/d/a8bf024c-06ed-422f-a792-1bd57eb46ae8",
+	"kb.read.compose": "用 Docker Compose 运行多服务应用",
+	"kb.read.compose.url":
+		"https://kb.hoandat.com/d/a5f88d06-5b86-4d7b-8f08-211d82ce3634",
+	"kb.read.dns": "Ubuntu 上的 DNS：电脑如何查询域名",
+	"kb.read.dns.url":
+		"https://kb.hoandat.com/d/6b35faed-7fa3-4ae0-a748-e57895fec0cc",
 	"kb.title": "值得了解的知识，英语和越南语双语。",
 	"kb.body":
 		"涵盖基础设施和软件工程，排成一个宇宙，你可以阅读、搜索，也可以问 AI。",
