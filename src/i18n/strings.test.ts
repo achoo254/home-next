@@ -107,7 +107,7 @@ describe("apps by kind", () => {
 	it("lists every app under Tools or Learning", () => {
 		expect(hostsOf("tools")).toEqual([
 			"chat.hoandat.com",
-			"tieude.hoandat.com",
+			"hanhtrinh.hoandat.com",
 			"scribe.hoandat.com",
 			"localman.hoandat.com",
 			"tunnel.hoandat.com",

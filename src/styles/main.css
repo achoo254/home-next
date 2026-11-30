@@ -680,21 +680,15 @@ main,
 	padding-block: var(--section-y);
 }
 
+/* One card on the calm side of the sky, as wide as a chapter's copy. */
 .workshop-grid {
-	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
-	gap: var(--space-8);
+	max-width: 36rem;
 	margin-top: var(--space-8);
 }
 
 .workshop-item {
 	padding-top: var(--space-6);
 	border-top: var(--border) solid var(--line-strong);
-}
-
-/* Staggered, like bodies at different points of one orbit. */
-.workshop-item:nth-child(2n) {
-	margin-top: var(--space-8);
 }
 
 /* A planned station: the hoandat logo inside a turning dashed ring. */
@@ -734,12 +728,6 @@ main,
 	}
 }
 
-.workshop-art {
-	width: 112px;
-	height: 112px;
-	border-radius: var(--radius);
-}
-
 .workshop-name {
 	margin-top: var(--space-5);
 	font-size: var(--step-3);
@@ -757,7 +745,7 @@ main,
 	color: var(--ink-2);
 }
 
-.workshop-item .text-link {
+.workshop-item .follow {
 	margin-top: var(--space-4);
 }
 
@@ -878,7 +866,9 @@ main,
 	margin-top: var(--space-3);
 }
 
+/* On its own line, so the links stay together in one row on a phone. */
 .follow-label {
+	flex-basis: 100%;
 	color: var(--ink-3);
 	font-size: var(--step--1);
 }
@@ -1041,17 +1031,8 @@ main,
 		padding: var(--space-5);
 	}
 
-	.workshop-grid,
 	.promises {
 		grid-template-columns: 1fr;
-	}
-
-	.workshop-grid {
-		gap: var(--space-8);
-	}
-
-	.workshop-item:nth-child(n) {
-		margin-top: 0;
 	}
 
 	/* Single column: the copy spans the whole width over the sky, with no

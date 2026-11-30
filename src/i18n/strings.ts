@@ -67,24 +67,23 @@ const en = {
 	"key.cta": "Manage your account",
 
 	"workshop.title": "More apps in orbit",
-	"tieude.tag": "Free help with small writing jobs.",
-	"tieude.body":
-		"An AI bot that does small writing jobs for you for free, right in the browser.",
-	"tieude.cta": "Meet Tiểu Đệ",
-	"tieude.alt": "Tiểu Đệ, the little robot in an orange hoodie",
 
 	"group.tools.title": "Tools",
 	"group.tools.intro": "Get things done faster, every day.",
 	"group.learn.title": "Learning",
 	"group.learn.intro": "Look things up in seconds.",
-	"group.app.chat": "Fast messaging with searchable history and bots.",
-	"group.app.tieude": "An AI bot that does small writing jobs for free.",
+	"group.app.chat":
+		"Messaging, group chats and bots; your Telegram and Zalo chats in one place, and the AI on your own machine at hand.",
+	"group.app.hanhtrinh":
+		"Your private career memory: jobs, income, skills and plans for the years ahead, kept up by your own AI over MCP.",
 	"group.app.scribe":
-		"Record audio and turn it into searchable, editable transcripts.",
-	"group.app.localman": "Mock APIs and an API client in your browser.",
-	"group.app.tunelo": "Your tunnels in the browser.",
+		"Record audio and get a Vietnamese transcript you can search and edit.",
+	"group.app.localman":
+		"Mock APIs and send test requests right in your browser.",
+	"group.app.tunelo":
+		"Put an app running on localhost on the internet with one command.",
 	"group.app.kb":
-		"Bilingual articles on infrastructure and software engineering to read, search and ask AI.",
+		"A bilingual English–Vietnamese library on infrastructure and software engineering: read without an account, write your own articles, ask AI with your own key.",
 
 	"made.title": "Made in Vietnam by one person and a crew of AI agents.",
 	"made.body":
@@ -169,24 +168,21 @@ const vi: Record<StringKey, string> = {
 	"key.cta": "Quản lý tài khoản",
 
 	"workshop.title": "Thêm app trên quỹ đạo",
-	"tieude.tag": "Viết giúp việc nhỏ, miễn phí.",
-	"tieude.body":
-		"Bot AI làm giúp bạn các việc viết lách nhỏ, miễn phí, ngay trên trình duyệt.",
-	"tieude.cta": "Gặp Tiểu Đệ",
-	"tieude.alt": "Tiểu Đệ, chú robot nhỏ mặc áo hoodie cam",
 
 	"group.tools.title": "Công cụ",
 	"group.tools.intro": "Làm việc nhanh hơn mỗi ngày.",
 	"group.learn.title": "Học tập",
 	"group.learn.intro": "Tra cứu là có.",
-	"group.app.chat": "Nhắn tin nhanh, tìm lại lịch sử tin nhắn và dùng bot.",
-	"group.app.tieude": "Bot AI làm giúp miễn phí các việc viết nhỏ.",
-	"group.app.scribe":
-		"Ghi âm và chuyển thành bản chép lời để tìm kiếm, chỉnh sửa.",
-	"group.app.localman": "Mock API và API client ngay trên trình duyệt.",
-	"group.app.tunelo": "Tunnel của bạn trên trình duyệt.",
+	"group.app.chat":
+		"Nhắn tin, nhóm chat và bot; gom chat Telegram, Zalo về một chỗ và điều khiển AI trên máy riêng của bạn.",
+	"group.app.hanhtrinh":
+		"Kho trí nhớ sự nghiệp riêng tư: công việc, thu nhập, kỹ năng và kế hoạch các năm tới, AI của bạn ghi giúp qua MCP.",
+	"group.app.scribe": "Ghi âm rồi chép lời tiếng Việt để tìm lại và chỉnh sửa.",
+	"group.app.localman": "Mock API và gửi thử request ngay trên trình duyệt.",
+	"group.app.tunelo":
+		"Đưa app đang chạy ở localhost ra internet bằng một lệnh.",
 	"group.app.kb":
-		"Kho tri thức song ngữ về hạ tầng và kỹ thuật phần mềm để đọc, tìm và hỏi AI.",
+		"Kho kiến thức song ngữ Anh – Việt về hạ tầng và kỹ thuật phần mềm: đọc không cần tài khoản, tự viết bài, hỏi AI bằng key riêng.",
 
 	"made.title": "Làm tại Việt Nam bởi một người và đội AI agent.",
 	"made.body":
@@ -269,21 +265,20 @@ const zhCN: Record<StringKey, string> = {
 	"key.cta": "管理你的账号",
 
 	"workshop.title": "轨道上的更多应用",
-	"tieude.tag": "免费帮你完成小型写作任务。",
-	"tieude.body": "一个 AI 机器人，直接在浏览器里免费帮你完成小型写作任务。",
-	"tieude.cta": "认识 Tiểu Đệ",
-	"tieude.alt": "Tiểu Đệ，穿橙色连帽衫的小机器人",
 
 	"group.tools.title": "工具",
 	"group.tools.intro": "每天更快把事做完。",
 	"group.learn.title": "学习",
 	"group.learn.intro": "几秒就能查到。",
-	"group.app.chat": "快速聊天，历史消息可搜索，还有机器人。",
-	"group.app.tieude": "免费帮你完成小型写作任务的 AI 机器人。",
-	"group.app.scribe": "录音并转成可搜索、可编辑的文字稿。",
-	"group.app.localman": "浏览器里的 Mock API 和 API 客户端。",
-	"group.app.tunelo": "在浏览器里管理你的隧道。",
-	"group.app.kb": "基础设施和软件工程的双语文章，可阅读、搜索，也可以问 AI。",
+	"group.app.chat":
+		"聊天、群聊和机器人；把 Telegram、Zalo 聊天汇到一处，还能操控你自己电脑上的 AI。",
+	"group.app.hanhtrinh":
+		"私密的职业记忆库：工作、收入、技能和未来几年的计划，由你自己的 AI 通过 MCP 帮你记录。",
+	"group.app.scribe": "录音并生成可搜索、可编辑的越南语文字稿。",
+	"group.app.localman": "在浏览器里模拟 API、发送测试请求。",
+	"group.app.tunelo": "一条命令把 localhost 上运行的应用发布到互联网。",
+	"group.app.kb":
+		"英越双语的基础设施与软件工程知识库：无需账号即可阅读，可自己写文章，用自己的密钥向 AI 提问。",
 
 	"made.title": "越南制造，由一个人和一支 AI 智能体团队打造。",
 	"made.body":
