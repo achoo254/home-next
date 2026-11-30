@@ -682,7 +682,7 @@ main,
 
 .workshop-grid {
 	display: grid;
-	grid-template-columns: 5fr 4fr 4fr;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
 	gap: var(--space-8);
 	margin-top: var(--space-8);
 }
@@ -692,13 +692,9 @@ main,
 	border-top: var(--border) solid var(--line-strong);
 }
 
-/* Staggered rows, like bodies at different points of one orbit. */
-.workshop-item:nth-child(3n + 2) {
+/* Staggered, like bodies at different points of one orbit. */
+.workshop-item:nth-child(2n) {
 	margin-top: var(--space-8);
-}
-
-.workshop-item:nth-child(3n) {
-	margin-top: var(--space-10);
 }
 
 /* A planned station: the hoandat logo inside a turning dashed ring. */
@@ -767,7 +763,7 @@ main,
 
 /* ---------- Apps by kind ---------- */
 
-/* Three columns after the main apps: Tools, Learning, Entertainment. One line
+/* Columns after the main apps: Tools, Learning. One line
    per app, no art, so the list stays a quick index rather than another stop. */
 .groups {
 	padding-block: var(--space-9);
@@ -902,7 +898,7 @@ main,
 
 .footer-grid {
 	display: grid;
-	grid-template-columns: 2fr 1fr 1fr 1fr auto;
+	grid-template-columns: 2fr 1fr 1fr auto;
 	gap: var(--space-6);
 }
 
@@ -942,7 +938,7 @@ main,
 .footer-col a {
 	display: inline-flex;
 	align-items: center;
-	/* Short names ("Clip", "Chat") still get a full-width touch target. */
+	/* Short names ("Chat") still get a full-width touch target. */
 	min-width: var(--target);
 	min-height: var(--target);
 	color: var(--ink-2);

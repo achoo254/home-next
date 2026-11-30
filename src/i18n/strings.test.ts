@@ -104,7 +104,7 @@ describe("apps by kind", () => {
 		return hostsIn(section.slice(start, next === -1 ? undefined : next));
 	};
 
-	it("lists every app under Tools, Entertainment or Learning", () => {
+	it("lists every app under Tools or Learning", () => {
 		expect(hostsOf("tools")).toEqual([
 			"chat.hoandat.com",
 			"tieude.hoandat.com",
@@ -112,22 +112,17 @@ describe("apps by kind", () => {
 			"localman.hoandat.com",
 			"tunnel.hoandat.com",
 		]);
-		expect(hostsOf("fun")).toEqual([
-			"tuvi.hoandat.com",
-			"clip.hoandat.com",
-			"chuanho.hoandat.com",
-		]);
 		expect(hostsOf("learn")).toEqual(["kb.hoandat.com"]);
 	});
 
-	it("shows entertainment after the other kinds, and the workshop after them all", () => {
+	it("shows Tools before Learning, and the workshop after them", () => {
 		const at = (marker: string) => html.indexOf(marker);
-		for (const [tools, learn, fun] of [
-			['id="group-tools"', 'id="group-learn"', 'id="group-fun"'],
-			['id="footer-tools"', 'id="footer-learn"', 'id="footer-fun"'],
+		for (const [tools, learn] of [
+			['id="group-tools"', 'id="group-learn"'],
+			['id="footer-tools"', 'id="footer-learn"'],
 		] as const) {
+			expect(at(tools)).toBeGreaterThan(-1);
 			expect(at(tools)).toBeLessThan(at(learn));
-			expect(at(learn)).toBeLessThan(at(fun));
 		}
 		expect(at('<section id="groups"')).toBeLessThan(
 			at('<section id="workshop"'),
@@ -143,15 +138,12 @@ describe("apps by kind", () => {
 		);
 	});
 
-	it("names the three kinds for each language", () => {
+	it("names the two kinds for each language", () => {
 		expect(STRINGS.en["group.tools.title"]).toBe("Tools");
-		expect(STRINGS.en["group.fun.title"]).toBe("Entertainment");
 		expect(STRINGS.en["group.learn.title"]).toBe("Learning");
 		expect(STRINGS.vi["group.tools.title"]).toBe("Công cụ");
-		expect(STRINGS.vi["group.fun.title"]).toBe("Giải trí");
 		expect(STRINGS.vi["group.learn.title"]).toBe("Học tập");
 		expect(STRINGS["zh-CN"]["group.tools.title"]).toBe("工具");
-		expect(STRINGS["zh-CN"]["group.fun.title"]).toBe("娱乐");
 		expect(STRINGS["zh-CN"]["group.learn.title"]).toBe("学习");
 	});
 

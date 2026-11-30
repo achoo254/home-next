@@ -72,28 +72,9 @@ const en = {
 		"An AI bot that does small writing jobs for you for free, right in the browser.",
 	"tieude.cta": "Meet Tiểu Đệ",
 	"tieude.alt": "Tiểu Đệ, the little robot in an orange hoodie",
-	"tuvi.tag": "A Vietnamese tử vi chart in a minute.",
-	"tuvi.body":
-		"Enter a birth date and hour to cast a twelve-palace chart, read what each star means and share it as an image. Charts follow the Vietnamese lunar calendar. For fun only.",
-	"tuvi.cta": "Cast a chart",
-	"tuvi.alt":
-		"The Tử Vi icon: a little owl astrologer in a starry hat holding a golden zodiac wheel",
-	"clip.tag": "Short vertical videos from a template.",
-	"clip.body":
-		"Pick a template, type a few lines and add up to three photos. Clip renders a vertical video with music, ready to download and share. Five videos a day per account.",
-	"clip.cta": "Make a clip",
-	"clip.alt": "The Clip icon: a smiling clapperboard character in a red hoodie",
-	"chuanho.tag": "Tap the wooden bell, light incense, ease up on harsh words.",
-	"chuanho.body":
-		"Tap the wooden bell to the beat, light incense, check in on your harsh words for the day and listen to Lofi Chùa Nhỏ. A few calm minutes a day, just for fun.",
-	"chuanho.cta": "Tap the bell",
-	"chuanho.alt":
-		"The Chùa Nhỏ icon: a round cream wooden bell with a mallet on a deep purple tile",
 
 	"group.tools.title": "Tools",
 	"group.tools.intro": "Get things done faster, every day.",
-	"group.fun.title": "Entertainment",
-	"group.fun.intro": "Just for fun.",
 	"group.learn.title": "Learning",
 	"group.learn.intro": "Look things up in seconds.",
 	"group.app.chat": "Fast messaging with searchable history and bots.",
@@ -102,11 +83,6 @@ const en = {
 		"Record audio and turn it into searchable, editable transcripts.",
 	"group.app.localman": "Mock APIs and an API client in your browser.",
 	"group.app.tunelo": "Your tunnels in the browser.",
-	"group.app.tuvi":
-		"Your 12-palace horoscope chart and a fortune stick every day, just for fun.",
-	"group.app.clip": "Short vertical videos from a template.",
-	"group.app.chuanho":
-		"Tap the wooden bell, light incense, ease up on harsh words. A calmer head, just for fun.",
 	"group.app.kb":
 		"Bilingual articles on infrastructure and software engineering to read, search and ask AI.",
 
@@ -198,28 +174,9 @@ const vi: Record<StringKey, string> = {
 		"Bot AI làm giúp bạn các việc viết lách nhỏ, miễn phí, ngay trên trình duyệt.",
 	"tieude.cta": "Gặp Tiểu Đệ",
 	"tieude.alt": "Tiểu Đệ, chú robot nhỏ mặc áo hoodie cam",
-	"tuvi.tag": "Lá số tử vi tiếng Việt trong một phút.",
-	"tuvi.body":
-		"Nhập ngày giờ sinh để lập lá số mười hai cung, xem nghĩa từng sao và chia sẻ thành ảnh. Lá số theo âm lịch Việt Nam. Chỉ để giải trí, tham khảo.",
-	"tuvi.cta": "Lập lá số",
-	"tuvi.alt":
-		"Biểu tượng Tử Vi: chú cú thầy tử vi đội mũ sao, ôm vòng hoàng đạo vàng",
-	"clip.tag": "Video dọc ngắn từ mẫu có sẵn.",
-	"clip.body":
-		"Chọn mẫu, gõ vài dòng và thêm tối đa ba ảnh. Clip dựng video dọc có nhạc, tải về và chia sẻ ngay. Mỗi tài khoản năm video một ngày.",
-	"clip.cta": "Làm video",
-	"clip.alt": "Biểu tượng Clip: chú bảng clapper tươi cười mặc áo hoodie đỏ",
-	"chuanho.tag": "Gõ mõ, thắp hương, bớt khẩu nghiệp.",
-	"chuanho.body":
-		"Gõ mõ theo nhịp, thắp hương, check-in khẩu nghiệp và nghe Lofi Chùa Nhỏ. Vài phút mỗi ngày cho tâm bớt lag, chơi cho vui.",
-	"chuanho.cta": "Gõ mõ",
-	"chuanho.alt":
-		"Biểu tượng Chùa Nhỏ: chiếc mõ tròn màu kem cùng dùi gõ trên nền tím đậm",
 
 	"group.tools.title": "Công cụ",
 	"group.tools.intro": "Làm việc nhanh hơn mỗi ngày.",
-	"group.fun.title": "Giải trí",
-	"group.fun.intro": "Chơi cho vui, xem cho đã.",
 	"group.learn.title": "Học tập",
 	"group.learn.intro": "Tra cứu là có.",
 	"group.app.chat": "Nhắn tin nhanh, tìm lại lịch sử tin nhắn và dùng bot.",
@@ -228,10 +185,6 @@ const vi: Record<StringKey, string> = {
 		"Ghi âm và chuyển thành bản chép lời để tìm kiếm, chỉnh sửa.",
 	"group.app.localman": "Mock API và API client ngay trên trình duyệt.",
 	"group.app.tunelo": "Tunnel của bạn trên trình duyệt.",
-	"group.app.tuvi": "Lập lá số 12 cung và xin quẻ mỗi ngày, xem cho vui.",
-	"group.app.clip": "Video dọc ngắn làm từ mẫu có sẵn.",
-	"group.app.chuanho":
-		"Gõ mõ, thắp hương, bớt khẩu nghiệp. Chơi cho tâm bớt lag.",
 	"group.app.kb":
 		"Kho tri thức song ngữ về hạ tầng và kỹ thuật phần mềm để đọc, tìm và hỏi AI.",
 
@@ -320,26 +273,9 @@ const zhCN: Record<StringKey, string> = {
 	"tieude.body": "一个 AI 机器人，直接在浏览器里免费帮你完成小型写作任务。",
 	"tieude.cta": "认识 Tiểu Đệ",
 	"tieude.alt": "Tiểu Đệ，穿橙色连帽衫的小机器人",
-	"tuvi.tag": "一分钟排出越南紫微命盘。",
-	"tuvi.body":
-		"输入出生日期和时辰，排出十二宫命盘，查看每颗星的含义，并分享为图片。命盘按越南农历推算。仅供娱乐。",
-	"tuvi.cta": "排命盘",
-	"tuvi.alt": "Tử Vi 图标：戴星星帽、抱着金色星盘的小猫头鹰占星师",
-	"clip.tag": "用模板制作竖屏短视频。",
-	"clip.body":
-		"选一个模板，输入几行字，最多添加三张照片。Clip 会生成带音乐的竖屏视频，可直接下载和分享。每个账号每天五个视频。",
-	"clip.cta": "制作视频",
-	"clip.alt": "Clip 图标：穿红色连帽衫、面带笑容的场记板角色",
-	"chuanho.tag": "敲木鱼、上香，少说狠话。",
-	"chuanho.body":
-		"跟着节拍敲木鱼、上香，记下今天说过的狠话，再听听 Lofi Chùa Nhỏ。每天静几分钟，图个开心。",
-	"chuanho.cta": "敲木鱼",
-	"chuanho.alt": "Chùa Nhỏ 图标：深紫色底上，一只奶油色圆木鱼和木槌",
 
 	"group.tools.title": "工具",
 	"group.tools.intro": "每天更快把事做完。",
-	"group.fun.title": "娱乐",
-	"group.fun.intro": "纯粹图个开心。",
 	"group.learn.title": "学习",
 	"group.learn.intro": "几秒就能查到。",
 	"group.app.chat": "快速聊天，历史消息可搜索，还有机器人。",
@@ -347,9 +283,6 @@ const zhCN: Record<StringKey, string> = {
 	"group.app.scribe": "录音并转成可搜索、可编辑的文字稿。",
 	"group.app.localman": "浏览器里的 Mock API 和 API 客户端。",
 	"group.app.tunelo": "在浏览器里管理你的隧道。",
-	"group.app.tuvi": "十二宫命盘，外加每日一签，图个开心。",
-	"group.app.clip": "用模板制作竖屏短视频。",
-	"group.app.chuanho": "敲木鱼、上香，少说狠话。让心静一静，图个开心。",
 	"group.app.kb": "基础设施和软件工程的双语文章，可阅读、搜索，也可以问 AI。",
 
 	"made.title": "越南制造，由一个人和一支 AI 智能体团队打造。",
