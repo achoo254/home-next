@@ -27,7 +27,9 @@ describe("page per language", () => {
 			expect(page).toMatch(
 				new RegExp(`^<!doctype html>\\n<html lang="${locale}"`),
 			);
-			expect(page).toContain(`<title>${STRINGS[locale]["meta.title"]}</title>`);
+			expect(page).toContain(
+				`<title data-i18n="meta.title">${STRINGS[locale]["meta.title"]}</title>`,
+			);
 			expect(page).toContain(`>${STRINGS[locale]["hero.title"]}<`);
 			expect(page).not.toContain(`>${STRINGS.en["hero.title"]}<`);
 			expect(page).toContain(`>${STRINGS[locale]["hero.cta.signup"]}<`);

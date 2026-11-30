@@ -3,38 +3,12 @@ import "./styles/tokens.css";
 import "./styles/main.css";
 import "./styles/cockpit-hud.css";
 import { type GuideDialog, mountGuideDialog } from "./guide/guide-dialog";
-import {
-	applyLocale,
-	localeFromPath,
-	mountLocaleSwitches,
-	pathOfLocale,
-	pickInitialLocale,
-	readSavedLocale,
-} from "./i18n/apply-locale";
+import { startPageLocale } from "./i18n/page-locale";
 
 const root = document.documentElement;
 
-// /vi/ and /zh-CN/ always show their language (search engines index them as
-// such); on / the saved choice or the browser decides. The address then
-// follows the language shown.
-const shipped = localeFromPath(location.pathname);
-let locale =
-	shipped !== "en"
-		? shipped
-		: pickInitialLocale(readSavedLocale(), navigator.languages);
-if (locale !== shipped) applyLocale(document, locale);
-showLocaleInAddress(locale);
-
-function showLocaleInAddress(shown: typeof locale): void {
-	const path = pathOfLocale(shown);
-	if (location.pathname !== path) {
-		history.replaceState(null, "", `${path}${location.search}${location.hash}`);
-	}
-}
-
-mountLocaleSwitches(document, locale, (picked) => {
+let locale = startPageLocale("", (picked) => {
 	locale = picked;
-	showLocaleInAddress(picked);
 	guide?.setLocale(picked);
 });
 

@@ -26,6 +26,8 @@ Trang tĩnh (Vite + TypeScript). Nền bay vũ trụ (dải Ngân Hà, sao) bằ
 | Màu sao và tông màu bầu trời theo trạm (`SKY_MOODS`) | `src/scene/scene-palette.ts` |
 | Nav, bong bóng thoại và bản đồ lộ trình (chạy cả khi không WebGL) | `src/guide/guide-dialog.ts`, `src/styles/cockpit-hud.css` |
 | Token thiết kế | `src/styles/tokens.css` |
+| Trang ủng hộ `/ung-ho` (`/vi/ung-ho`, `/zh-CN/ung-ho`): VietQR qua `/api/gifts` và Ko-fi | `ung-ho/index.html`, `src/support/`, `src/styles/support.css`; footer hai trang phải giống hệt (`src/support/support-page.test.ts`) |
+| Trang theo từng ngôn ngữ lúc build (`PAGES` trong `vite.config.ts`, `src/i18n/locale-page.ts`) | thêm trang mới thì thêm vào `PAGES`; tiêu đề và mô tả lấy từ `data-i18n` của `<title>` và thẻ description |
 
 Thêm một app vào khối có sẵn mà không thành trạm: thêm một mục vào `#groups` và một cột footer trong `index.html` cùng chuỗi `group.app.<app>`; không đụng trạm. Không thêm khối thứ ba nếu chưa có quyết định. Thêm một app: thêm chương (kèm ảnh `art-<app>-360/720.webp` và dấu `mark-<app>-64.webp`) và mục lộ trình trong `index.html`, chuỗi `guide.<n>`/`route.<n>`, một tâm trạng trong `SKY_MOODS` và một bầu trời `public/sky-<bộ>-<trạm>-1440.webp` + `-2560.webp` (vẽ cùng phong cách render 3D bóng), rồi tăng `STOP_COUNT`. Gỡ một trạm thì làm ngược lại, đánh số lại `guide.<n>`/`route.<n>`/`data-route`, và đổi tên bộ bầu trời (`SKY_SET`) vì ảnh các trạm sau bị dời số. `src/i18n/strings.test.ts` bắt lỗi lệch số chương với số trạm và khoá chuỗi bị thiếu.
 
@@ -35,7 +37,7 @@ Node ≥ 22.12, pnpm. Lệnh và cổng dev/preview: `scripts` trong `package.js
 
 ## Deploy
 
-Production: <https://hoandat.com>, Cloudflare đứng trước nginx trên máy chủ chung của hệ sinh thái; `www` và `http` chuyển 301 về `https://hoandat.com/`. Cấu hình nginx gốc: `infra/nginx/hoandat.com.conf`.
+Production: <https://hoandat.com>, Cloudflare đứng trước nginx trên máy chủ chung của hệ sinh thái; `www` và `http` chuyển 301 về `https://hoandat.com/`. Cấu hình nginx gốc: `infra/nginx/hoandat.com.conf`. Ngoài file tĩnh, nginx chỉ chuyển hai đường của trang ủng hộ, `POST /api/gifts` và `GET /api/gifts/TD<5 ký tự>`, sang app `tieu-de-next` chạy trên cùng máy (loopback); mọi đường khác dưới `/api/` trả 404. Đổi file nginx chỉ có hiệu lực khi chạy deploy tay `infra/deploy.sh` (CI không đổi được nginx).
 
 **Deploy khi gọi (từ 25/11/2026):** push lên `main` chỉ chạy `ci`. Xong một việc thì chạy `tools/deploy-prod.sh` của workspace `hoandat-app` (hoặc `gh workflow run deploy.yml`); mỗi tối 22:50 workflow tự chạy nếu `main` đi trước lần deploy thành công gần nhất. Workflow lấy đầu `main`, chờ `ci` của commit đó xanh rồi `.github/workflows/deploy.yml` build trong job không có khoá, rồi job deploy tải bản build lên bằng user hạn chế `hoandat-home-deploy` và chạy lệnh sudo duy nhất user đó có, `/usr/local/sbin/hoandat-home-activate-incoming` (bản cài của `infra/activate-incoming.sh`): kiểm bản tải lên, thay `dist/` (giữ `dist.prev`), kiểm trang qua origin, hỏng thì trả bản cũ. Sau đó kiểm `https://hoandat.com/RELEASE` trả đúng mã bản. CI không đổi được nginx hay script root.
 

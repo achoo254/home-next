@@ -40,6 +40,23 @@ export function pickInitialLocale(
 	return "en";
 }
 
+/**
+ * A language asked for in the address (`?lang=vi`, as the support card of
+ * the other apps links here), or null when there is none we have.
+ */
+export function localeFromQuery(search: string): Locale | null {
+	const asked = new URLSearchParams(search).get("lang");
+	return isLocale(asked) ? asked : null;
+}
+
+/** The query without `lang`, once the path itself names the language. */
+export function searchWithoutLang(search: string): string {
+	const params = new URLSearchParams(search);
+	params.delete("lang");
+	const rest = params.toString();
+	return rest ? `?${rest}` : "";
+}
+
 export function readSavedLocale(): string | null {
 	return readPreferences(PREFERENCE_OPTIONS).lang ?? null;
 }
@@ -49,8 +66,9 @@ export function saveLocale(locale: Locale): void {
 }
 
 /**
- * Swaps every `data-i18n` text and every `data-i18n-<attr>` attribute.
- * Unknown keys are left as shipped so a typo never blanks the page.
+ * Swaps every `data-i18n` text (the `<title>` included) and every
+ * `data-i18n-<attr>` attribute. Unknown keys are left as shipped so a typo
+ * never blanks the page.
  */
 export function applyLocale(root: Document, locale: Locale): void {
 	const strings = STRINGS[locale];
@@ -79,8 +97,6 @@ export function applyLocale(root: Document, locale: Locale): void {
 			button.getAttribute("data-locale-switch") === locale,
 		);
 	}
-
-	root.title = strings["meta.title"];
 }
 
 /**
@@ -125,6 +141,10 @@ export function localeFromPath(pathname: string): Locale {
 	return "en";
 }
 
-export function pathOfLocale(locale: Locale): string {
-	return LOCALE_PATHS[locale];
+/** Pages other than the home page live under each language's path. */
+export const SUPPORT_PAGE = "ung-ho";
+
+/** The address of `page` ("" is the home page) in a language: /, /vi/, /vi/ung-ho. */
+export function pathOfLocale(locale: Locale, page = ""): string {
+	return `${LOCALE_PATHS[locale]}${page}`;
 }

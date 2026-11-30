@@ -1,6 +1,6 @@
 import { parseHTML } from "linkedom";
-import { LOCALE_PATHS, applyLocale } from "./apply-locale";
-import { LOCALES, type Locale, STRINGS } from "./strings";
+import { applyLocale, pathOfLocale } from "./apply-locale";
+import { LOCALES, type Locale, STRINGS, isStringKey } from "./strings";
 
 export const SITE_ORIGIN = "https://hoandat.com";
 
@@ -19,32 +19,49 @@ function setAttribute(
 	element.setAttribute(name, value);
 }
 
+function keyOf(document: Document, selector: string, attribute: string) {
+	const key = document.querySelector(selector)?.getAttribute(attribute) ?? "";
+	if (!isStringKey(key)) throw new Error(`${selector} has no string key`);
+	return key;
+}
+
 /**
- * The page of one language (/vi/, /zh-CN/) written at build time from the
- * built index.html: the same swap the browser makes (applyLocale), plus the
+ * The page of one language (/vi/, /zh-CN/, /vi/ung-ho) written at build time
+ * from a built page: the same swap the browser makes (applyLocale), plus the
  * head tags search engines and link previews read, so the page is in that
- * language without running JS.
+ * language without running JS. `page` is "" for the home page; the title and
+ * description keys come from the page's own `<title>` and description tag.
  */
-export function localePage(indexHtml: string, locale: Locale): string {
-	const { document } = parseHTML(indexHtml) as unknown as {
+export function localePage(
+	sourceHtml: string,
+	locale: Locale,
+	page = "",
+): string {
+	const { document } = parseHTML(sourceHtml) as unknown as {
 		document: Document;
 	};
+	const titleKey = keyOf(document, "title", "data-i18n");
+	const descriptionKey = keyOf(
+		document,
+		'meta[name="description"]',
+		"data-i18n-content",
+	);
 	applyLocale(document, locale);
 	const strings = STRINGS[locale];
-	const url = `${SITE_ORIGIN}${LOCALE_PATHS[locale]}`;
+	const url = `${SITE_ORIGIN}${pathOfLocale(locale, page)}`;
 	setAttribute(document, 'link[rel="canonical"]', "href", url);
 	setAttribute(document, 'meta[property="og:url"]', "content", url);
 	setAttribute(
 		document,
 		'meta[property="og:title"]',
 		"content",
-		strings["meta.title"],
+		strings[titleKey],
 	);
 	setAttribute(
 		document,
 		'meta[property="og:description"]',
 		"content",
-		strings["meta.description"],
+		strings[descriptionKey],
 	);
 	return `<!doctype html>\n${document.documentElement.outerHTML}\n`;
 }

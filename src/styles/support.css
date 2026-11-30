@@ -1,0 +1,244 @@
+/* The support page (/ung-ho): glass panels over the launch sky, values from tokens.css. */
+
+.support {
+	padding-block: calc(var(--header-h) + var(--space-7)) var(--space-9);
+}
+
+.support-inner {
+	display: grid;
+	gap: var(--space-5);
+	max-width: 46rem;
+}
+
+.support-panel {
+	padding: var(--space-6);
+	background: var(--surface-veil);
+	border: var(--border) solid var(--line);
+	border-radius: var(--radius);
+	backdrop-filter: blur(6px);
+}
+
+.support-title {
+	font-size: var(--step-4);
+	line-height: var(--leading-display);
+}
+
+.support-lead {
+	max-width: var(--measure);
+	margin-top: var(--space-4);
+	color: var(--ink-2);
+}
+
+.support-note {
+	margin-top: var(--space-4);
+	padding-left: var(--space-3);
+	border-left: 2px solid var(--accent);
+	color: var(--ink-2);
+	font-size: var(--step--1);
+}
+
+.support-heading {
+	font-size: var(--step-2);
+}
+
+.support-form {
+	margin-top: var(--space-5);
+}
+
+.support-label {
+	display: block;
+	margin-bottom: var(--space-2);
+	color: var(--ink-2);
+	font-size: var(--step--1);
+	font-weight: 500;
+}
+
+.support-form-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-3);
+}
+
+.support-input {
+	flex: 1 1 12rem;
+	min-width: 0;
+	min-height: var(--target);
+	padding: 0 var(--space-4);
+	background: var(--bg-raise);
+	border: var(--border) solid var(--line-strong);
+	border-radius: var(--radius-sm);
+	color: var(--ink);
+	font: 500 var(--step-0) / 1 var(--font-mono);
+	transition: border-color var(--dur-state) var(--ease-out);
+}
+
+.support-input:focus-visible {
+	border-color: var(--focus);
+	outline-offset: 1px;
+}
+
+.support-input[aria-invalid="true"] {
+	border-color: var(--accent);
+}
+
+.support-form .button:disabled {
+	cursor: progress;
+	opacity: 0.7;
+	transform: none;
+}
+
+.support-hint {
+	margin-top: var(--space-2);
+	color: var(--ink-3);
+	font-size: var(--step--1);
+}
+
+.support-error,
+.support-copy-error {
+	margin-top: var(--space-3);
+	color: var(--accent);
+	font-size: var(--step--1);
+	font-weight: 500;
+}
+
+.support-result {
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	gap: var(--space-6);
+	align-items: start;
+	margin-top: var(--space-6);
+	padding-top: var(--space-6);
+	border-top: var(--border) solid var(--line);
+}
+
+.support-result[hidden],
+.support-error[hidden],
+.support-copy-error[hidden] {
+	display: none;
+}
+
+/* The QR stays black on white whatever the theme, so every bank app reads it. */
+.support-qr {
+	padding: var(--space-3);
+	background: var(--tile);
+	border-radius: var(--radius);
+}
+
+.support-qr-img {
+	width: 216px;
+	height: 216px;
+	image-rendering: pixelated;
+}
+
+.support-scan {
+	color: var(--ink-2);
+	font-size: var(--step--1);
+}
+
+.support-fields {
+	display: grid;
+	gap: var(--space-2);
+	margin: var(--space-4) 0 0;
+}
+
+.support-field {
+	display: grid;
+	gap: var(--space-1);
+	padding-bottom: var(--space-2);
+	border-bottom: var(--border) solid var(--line);
+}
+
+.support-field dt {
+	color: var(--ink-3);
+	font-size: var(--step--1);
+}
+
+.support-field dd {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-3);
+	margin: 0;
+}
+
+.support-value {
+	min-width: 0;
+	font: 500 var(--step-0) / 1.35 var(--font-mono);
+	overflow-wrap: anywhere;
+	user-select: all;
+}
+
+.support-copy {
+	flex: none;
+	min-width: var(--target);
+	min-height: var(--target);
+	padding-inline: var(--space-3);
+	background: none;
+	border: var(--border) solid var(--line-strong);
+	border-radius: var(--radius-sm);
+	color: var(--ink-2);
+	font: inherit;
+	font-size: var(--step--1);
+	cursor: pointer;
+	transition:
+		border-color var(--dur-state) var(--ease-out),
+		color var(--dur-state) var(--ease-out);
+}
+
+.support-copy:hover {
+	border-color: var(--violet-soft);
+	color: var(--ink);
+}
+
+.support-copy.is-copied {
+	border-color: var(--accent);
+	color: var(--accent);
+}
+
+.support-status {
+	margin-top: var(--space-4);
+	color: var(--ink-2);
+	font-size: var(--step--1);
+}
+
+.support-status:empty {
+	display: none;
+}
+
+.support-status.is-paid {
+	color: var(--accent);
+	font-size: var(--step-1);
+	font-weight: 600;
+}
+
+.support-kofi {
+	margin-top: var(--space-4);
+}
+
+@media (max-width: 720px) {
+	.support {
+		padding-top: calc(var(--header-h) + var(--space-5));
+	}
+
+	.support-panel {
+		padding: var(--space-5);
+	}
+
+	.support-form-row .button {
+		flex: 1 1 100%;
+	}
+
+	.support-result {
+		grid-template-columns: minmax(0, 1fr);
+		gap: var(--space-5);
+	}
+
+	.support-qr {
+		justify-self: center;
+	}
+
+	.support-qr-img {
+		width: min(64vw, 240px);
+		height: min(64vw, 240px);
+	}
+}

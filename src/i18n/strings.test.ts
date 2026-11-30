@@ -72,7 +72,7 @@ describe("page structure", () => {
 
 describe("texts of Knowledge Base", () => {
 	it("links three texts in the page's language, as the HTML ships them in English", () => {
-		const keys = [...html.matchAll(/data-i18n-href="([^"]+)"/g)].map(
+		const keys = [...html.matchAll(/data-i18n-href="(kb\.read\.[^"]+)"/g)].map(
 			(match) => match[1] ?? "",
 		);
 		expect(keys).toHaveLength(3);

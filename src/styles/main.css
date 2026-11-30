@@ -910,6 +910,11 @@ main,
 	color: var(--ink);
 }
 
+/* Privacy, account and support links share one line: keep them apart. */
+.footer-legal:not(:last-child) {
+	margin-right: var(--space-4);
+}
+
 .footer-col {
 	display: flex;
 	flex-direction: column;

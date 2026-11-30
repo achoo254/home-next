@@ -105,6 +105,53 @@ const en = {
 	"footer.account": "Your account",
 	"footer.rights": "© 2026 hoandat.com",
 	"footer.privacy": "Privacy",
+	"footer.support": "Support ☕",
+	"footer.support.url": "/ung-ho",
+	"nav.home.url": "/",
+
+	"support.meta.title": "Buy me a coffee · hoandat",
+	"support.meta.description":
+		"Every hoandat app is free and made by one person. If one helps you, buy a coffee by bank transfer (VietQR) or on Ko-fi. Entirely voluntary.",
+	"support.title": "Buy me a coffee",
+	"support.lead":
+		"Every hoandat app is free and made by one person with a crew of AI agents. If one of them helps you, a coffee keeps the servers running.",
+	"support.note":
+		"Entirely voluntary: nothing is sold and nothing is given in return.",
+	"support.qr.title": "Bank transfer in Vietnam (VietQR)",
+	"support.amount.label": "Amount (VND)",
+	"support.amount.hint": "From 5,000 to 5,000,000 VND.",
+	"support.submit": "Get the QR code",
+	"support.busy": "Creating the QR code…",
+	"support.qr.alt": "VietQR code for the transfer",
+	"support.scan": "Scan it with your banking app, or copy the details below.",
+	"support.field.amount": "Amount",
+	"support.field.content": "Transfer content",
+	"support.field.bank": "Bank",
+	"support.field.account": "Account number",
+	"support.field.name": "Account name",
+	"support.content.note":
+		"Keep the transfer content exactly as shown so the coffee can be matched.",
+	"support.copy": "Copy",
+	"support.copied": "Copied",
+	"support.copy.failed":
+		"Copying did not work here. Select the text and copy it by hand.",
+	"support.currency": "VND",
+	"support.status.waiting":
+		"Waiting for the transfer… this page updates by itself.",
+	"support.status.paid": "Received. Thank you so much for the coffee!",
+	"support.status.timeout":
+		"Stopped checking after 20 minutes. If you have transferred, it still arrives. Thank you!",
+	"support.status.unknown":
+		"This code can no longer be checked. If you have not transferred yet, get a new QR code.",
+	"support.error.amount": "Enter a whole amount from 5,000 to 5,000,000 VND.",
+	"support.error.busy":
+		"Too many tries in a short time. Please wait a few minutes and try again.",
+	"support.error.server":
+		"The QR code cannot be created right now. Please try again later, or use Ko-fi.",
+	"support.kofi.title": "International cards (Ko-fi)",
+	"support.kofi.body":
+		"Paying from outside Vietnam? Ko-fi takes international cards.",
+	"support.kofi.cta": "Buy a coffee on Ko-fi",
 } as const;
 
 export type StringKey = keyof typeof en;
@@ -205,6 +252,50 @@ const vi: Record<StringKey, string> = {
 	"footer.account": "Tài khoản của bạn",
 	"footer.rights": "© 2026 hoandat.com",
 	"footer.privacy": "Quyền riêng tư",
+	"footer.support": "Ủng hộ ☕",
+	"footer.support.url": "/vi/ung-ho",
+	"nav.home.url": "/vi/",
+
+	"support.meta.title": "Mời mình ly cà phê · hoandat",
+	"support.meta.description":
+		"Mọi app hoandat đều miễn phí, do một người làm. Thấy có ích thì mời mình ly cà phê qua chuyển khoản VietQR hoặc Ko-fi. Hoàn toàn tự nguyện.",
+	"support.title": "Mời mình ly cà phê",
+	"support.lead":
+		"Mọi app hoandat đều miễn phí, do một người cùng đội AI agent làm. Thấy app nào có ích thì một ly cà phê giúp máy chủ chạy tiếp.",
+	"support.note":
+		"Hoàn toàn tự nguyện, không mua bán gì, không có quà đổi lại.",
+	"support.qr.title": "Chuyển khoản trong nước (VietQR)",
+	"support.amount.label": "Số tiền (VND)",
+	"support.amount.hint": "Từ 5.000 đến 5.000.000 đ.",
+	"support.submit": "Lấy mã QR",
+	"support.busy": "Đang tạo mã QR…",
+	"support.qr.alt": "Mã VietQR để chuyển khoản",
+	"support.scan": "Quét bằng app ngân hàng, hoặc chép thông tin bên dưới.",
+	"support.field.amount": "Số tiền",
+	"support.field.content": "Nội dung chuyển khoản",
+	"support.field.bank": "Ngân hàng",
+	"support.field.account": "Số tài khoản",
+	"support.field.name": "Chủ tài khoản",
+	"support.content.note":
+		"Giữ nguyên nội dung chuyển khoản để mình nhận ra ly cà phê của bạn.",
+	"support.copy": "Chép",
+	"support.copied": "Đã chép",
+	"support.copy.failed":
+		"Không chép được ở đây. Bạn chọn chữ rồi chép tay giúp mình nhé.",
+	"support.currency": "đ",
+	"support.status.waiting": "Đang chờ chuyển khoản… trang tự cập nhật.",
+	"support.status.paid": "Đã nhận được. Cảm ơn bạn nhiều vì ly cà phê!",
+	"support.status.timeout":
+		"Đã ngừng kiểm sau 20 phút. Nếu bạn đã chuyển khoản thì tiền vẫn tới. Cảm ơn bạn!",
+	"support.status.unknown":
+		"Mã này không kiểm được nữa. Nếu chưa chuyển khoản, bạn lấy mã QR mới nhé.",
+	"support.error.amount": "Nhập số tiền nguyên từ 5.000 đến 5.000.000 đ.",
+	"support.error.busy": "Bạn thử nhiều lần quá, chờ vài phút rồi thử lại nhé.",
+	"support.error.server":
+		"Chưa tạo được mã QR lúc này. Bạn thử lại sau, hoặc dùng Ko-fi nhé.",
+	"support.kofi.title": "Thẻ quốc tế (Ko-fi)",
+	"support.kofi.body": "Ở ngoài Việt Nam? Ko-fi nhận thẻ quốc tế.",
+	"support.kofi.cta": "Mời cà phê qua Ko-fi",
 };
 
 /** Simplified Chinese. Product names stay as they are written everywhere else. */
@@ -300,6 +391,47 @@ const zhCN: Record<StringKey, string> = {
 	"footer.account": "你的账号",
 	"footer.rights": "© 2026 hoandat.com",
 	"footer.privacy": "隐私",
+	"footer.support": "支持 ☕",
+	"footer.support.url": "/zh-CN/ung-ho",
+	"nav.home.url": "/zh-CN/",
+
+	"support.meta.title": "请我喝杯咖啡 · hoandat",
+	"support.meta.description":
+		"hoandat 的每个应用都免费，由一个人打造。如果对你有帮助，可以通过 VietQR 转账或 Ko-fi 请我喝杯咖啡。完全自愿。",
+	"support.title": "请我喝杯咖啡",
+	"support.lead":
+		"hoandat 的每个应用都免费，由一个人和一支 AI 智能体团队打造。如果某个应用帮到了你，一杯咖啡能让服务器继续运转。",
+	"support.note": "完全自愿：不买卖任何东西，也没有回报。",
+	"support.qr.title": "越南银行转账（VietQR）",
+	"support.amount.label": "金额（越南盾）",
+	"support.amount.hint": "5,000 至 5,000,000 越南盾。",
+	"support.submit": "获取二维码",
+	"support.busy": "正在生成二维码…",
+	"support.qr.alt": "用于转账的 VietQR 二维码",
+	"support.scan": "用银行应用扫码，或复制下面的信息。",
+	"support.field.amount": "金额",
+	"support.field.content": "转账备注",
+	"support.field.bank": "银行",
+	"support.field.account": "账号",
+	"support.field.name": "户名",
+	"support.content.note": "请保持转账备注与显示的完全一致，以便核对。",
+	"support.copy": "复制",
+	"support.copied": "已复制",
+	"support.copy.failed": "这里无法复制，请手动选择文字复制。",
+	"support.currency": "越南盾",
+	"support.status.waiting": "正在等待转账……页面会自动更新。",
+	"support.status.paid": "已收到。非常感谢你请的咖啡！",
+	"support.status.timeout":
+		"20 分钟后已停止检查。如果你已经转账，款项仍会到账。谢谢你！",
+	"support.status.unknown":
+		"此代码已无法查询。如果还没转账，请重新获取二维码。",
+	"support.error.amount":
+		"请输入 5,000 至 5,000,000 之间的整数金额（越南盾）。",
+	"support.error.busy": "短时间内尝试次数过多，请等几分钟再试。",
+	"support.error.server": "暂时无法生成二维码。请稍后再试，或使用 Ko-fi。",
+	"support.kofi.title": "国际银行卡（Ko-fi）",
+	"support.kofi.body": "在越南以外付款？Ko-fi 支持国际银行卡。",
+	"support.kofi.cta": "在 Ko-fi 请咖啡",
 };
 
 export const STRINGS: Readonly<Record<Locale, Record<StringKey, string>>> = {
