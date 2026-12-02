@@ -59,7 +59,7 @@ const en = {
 		"https://kb.hoandat.com/d/6b35faed-7fa3-4ae0-a748-e57895fec0cc",
 	"kb.title": "Everything worth knowing, in English and Vietnamese.",
 	"kb.body":
-		"It covers infrastructure and software engineering, laid out as one universe you can read, search and ask AI.",
+		"It covers infrastructure and software engineering. It now lives inside Chat, where you can read, search and ask AI.",
 
 	"key.title": "One key opens every door.",
 	"key.body":
@@ -83,7 +83,7 @@ const en = {
 	"group.app.tunelo":
 		"Put an app running on localhost on the internet with one command.",
 	"group.app.kb":
-		"A bilingual English–Vietnamese library on infrastructure and software engineering: read without an account, write your own articles, ask AI with your own key.",
+		"A bilingual English–Vietnamese library on infrastructure and software engineering, now inside Chat. Shared articles open without an account.",
 
 	"made.title": "Made in Vietnam by one person and a crew of AI agents.",
 	"made.body":
@@ -207,7 +207,7 @@ const vi: Record<StringKey, string> = {
 		"https://kb.hoandat.com/d/98e55f1d-23ce-49d7-97f6-6cfae88e4dca",
 	"kb.title": "Kho tri thức song ngữ Anh – Việt.",
 	"kb.body":
-		"Hạ tầng và kỹ thuật phần mềm, xếp thành một vũ trụ để bạn đọc, tìm và hỏi AI.",
+		"Hạ tầng và kỹ thuật phần mềm, nay nằm trong Chat: đọc, tìm và hỏi AI ngay ở đó.",
 
 	"key.title": "Một chìa khoá mở mọi cửa.",
 	"key.body":
@@ -229,7 +229,7 @@ const vi: Record<StringKey, string> = {
 	"group.app.tunelo":
 		"Đưa app đang chạy ở localhost ra internet bằng một lệnh.",
 	"group.app.kb":
-		"Kho kiến thức song ngữ Anh – Việt về hạ tầng và kỹ thuật phần mềm: đọc không cần tài khoản, tự viết bài, hỏi AI bằng key riêng.",
+		"Kho kiến thức song ngữ Anh – Việt về hạ tầng và kỹ thuật phần mềm, nay nằm trong Chat. Bài được chia sẻ vẫn mở được không cần tài khoản.",
 
 	"made.title": "Làm tại Việt Nam bởi một người và đội AI agent.",
 	"made.body":
@@ -348,7 +348,7 @@ const zhCN: Record<StringKey, string> = {
 		"https://kb.hoandat.com/d/6b35faed-7fa3-4ae0-a748-e57895fec0cc",
 	"kb.title": "值得了解的知识，英语和越南语双语。",
 	"kb.body":
-		"涵盖基础设施和软件工程，排成一个宇宙，你可以阅读、搜索，也可以问 AI。",
+		"涵盖基础设施和软件工程，现已并入 Chat，可在其中阅读、搜索，也可以问 AI。",
 
 	"key.title": "一把钥匙，打开每一扇门。",
 	"key.body":
@@ -369,7 +369,7 @@ const zhCN: Record<StringKey, string> = {
 	"group.app.localman": "在浏览器里模拟 API、发送测试请求。",
 	"group.app.tunelo": "一条命令把 localhost 上运行的应用发布到互联网。",
 	"group.app.kb":
-		"英越双语的基础设施与软件工程知识库：无需账号即可阅读，可自己写文章，用自己的密钥向 AI 提问。",
+		"英越双语的基础设施与软件工程知识库，现已并入 Chat。分享的文章无需账号即可阅读。",
 
 	"made.title": "越南制造，由一个人和一支 AI 智能体团队打造。",
 	"made.body":

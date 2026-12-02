@@ -63,7 +63,7 @@ describe("page structure", () => {
 		const apps = [...hero.matchAll(/class="hero-app" href="([^"]+)"/g)].map(
 			(match) => new URL((match[1] ?? "").replaceAll("&amp;", "&")).host,
 		);
-		expect(apps).toEqual(["kb.hoandat.com", "chat.hoandat.com"]);
+		expect(apps).toEqual(["chat.hoandat.com"]);
 		expect(hero).toMatch(
 			/href="https:\/\/auth\.hoandat\.com\/account\?signup=1" data-i18n="hero\.cta\.signup"/,
 		);
@@ -112,7 +112,7 @@ describe("apps by kind", () => {
 			"localman.hoandat.com",
 			"tunnel.hoandat.com",
 		]);
-		expect(hostsOf("learn")).toEqual(["kb.hoandat.com"]);
+		expect(hostsOf("learn")).toEqual(["chat.hoandat.com"]);
 	});
 
 	it("shows Tools before Learning, and the workshop after them", () => {
